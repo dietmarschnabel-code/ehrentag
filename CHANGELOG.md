@@ -6,7 +6,11 @@ All notable changes to this project. The version number is also the Android `ver
 ## 1.0.5 – 2026-12-12
 
 ### Added
-- **Banner support for non-Western character sets.**
+- **Banner text in any script:** Arabic, Cyrillic, Greek, Hindi, Chinese, Japanese and other characters that the built-in
+  5x7 pixel font cannot show are now drawn with the system fonts on a finer pixel grid with the same animation
+  (right-to-left text included). Previously they were shown as `?`.
+- **Large-screen Play Store screenshots** (`scripts/make-store-screenshots-large.js`, output in `store/screenshots-large/`):
+  tablet, foldable (1:1, 4:3, 10:16), Chromebook/desktop and Android XR, in English and German.
 
 ## 1.0.4 – 2026-11-27
 
