@@ -3,6 +3,11 @@
 All notable changes to this project. The version number is also the Android `versionCode` basis
 (major × 1,000,000 + minor × 1,000 + patch), so every release must have a higher version than the one before.
 
+## 1.0.5 – 2026-12-12
+
+### Added
+- **Banner support for non-Western character sets.**
+
 ## 1.0.4 – 2026-11-27
 
 ### Added

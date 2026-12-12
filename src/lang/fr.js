@@ -68,7 +68,7 @@ I18N.fr = {
   warnHint: 'Les dates mises en évidence s’affichent en jaune. 0 jour = pas de mise en évidence.',
   bannerTitle: 'Bannière et message',
   labelBannerText: 'Texte de la bannière',
-  bannerHint: 'Par défaut : MARTIN. Les textes plus longs rétrécissent automatiquement (16 caractères maximum ; lettres latines uniquement).',
+  bannerHint: 'Par défaut : MARTIN. Les textes plus longs rétrécissent automatiquement (16 caractères maximum).',
   labelSubtitle: 'Message sous la bannière',
   subOpt_carnival: 'Compte à rebours jusqu’au carnaval (11 nov.)',
   subOpt_custom: 'Texte personnalisé',

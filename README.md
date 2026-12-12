@@ -123,8 +123,9 @@ A date on 29 February is shown on 28 February in non-leap years.
 ### Banner and message
 
 - **Banner text:** the big animated text, `MARTIN` by default. Up to 16 characters: Latin letters (including Ä Ö Ü), digits,
-  spaces and `! ? . , : - + / & ' ♥`. Other characters (Cyrillic, Arabic, Chinese …) are shown as `?`. Longer texts are
-  shrunk automatically so they always fit.
+  spaces and `! ? . , : - + / & ' ♥`. Any other script (Arabic, Cyrillic, Greek, Hindi, Chinese, Japanese …) is drawn with the
+  system fonts and shown on a finer pixel grid with the same rainbow animation; right-to-left text works too. Longer
+  texts are shrunk automatically so they always fit.
 - **Message below the banner:** choose between a countdown to carnival season (the default, 11 Nov at 11:11), a
   countdown to any of the special days below, the **next special day of your traditions**, your own fixed text, or no
   message at all.

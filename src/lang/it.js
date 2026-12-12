@@ -68,7 +68,7 @@ I18N.it = {
   warnHint: 'Le date evidenziate sono mostrate in giallo. 0 giorni = nessuna evidenziazione.',
   bannerTitle: 'Banner e messaggio',
   labelBannerText: 'Testo del banner',
-  bannerHint: 'Predefinito: MARTIN. I testi più lunghi si riducono automaticamente (massimo 16 caratteri; solo lettere latine).',
+  bannerHint: 'Predefinito: MARTIN. I testi più lunghi si riducono automaticamente (massimo 16 caratteri).',
   labelSubtitle: 'Messaggio sotto il banner',
   subOpt_carnival: 'Conto alla rovescia fino al carnevale (11 nov)',
   subOpt_custom: 'Testo personalizzato',

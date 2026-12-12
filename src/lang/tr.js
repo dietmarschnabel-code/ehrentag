@@ -68,7 +68,7 @@ I18N.tr = {
   warnHint: 'Vurgulanan tarihler sarı gösterilir. 0 gün = vurgu yok.',
   bannerTitle: 'Afiş ve mesaj',
   labelBannerText: 'Afiş metni',
-  bannerHint: 'Varsayılan: MARTIN. Uzun metinler otomatik küçülür (en fazla 16 karakter; yalnızca Latin harfleri).',
+  bannerHint: 'Varsayılan: MARTIN. Uzun metinler otomatik küçülür (en fazla 16 karakter).',
   labelSubtitle: 'Afişin altındaki mesaj',
   subOpt_carnival: 'Karnaval sezonuna (11 Kasım) geri sayım',
   subOpt_custom: 'Özel metin',

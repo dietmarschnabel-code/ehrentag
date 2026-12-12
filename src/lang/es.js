@@ -68,7 +68,7 @@ I18N.es = {
   warnHint: 'Las fechas resaltadas se muestran en amarillo. 0 días = sin resaltado.',
   bannerTitle: 'Banner y mensaje',
   labelBannerText: 'Texto del banner',
-  bannerHint: 'Predeterminado: MARTIN. Los textos largos se reducen automáticamente (máx. 16 caracteres; solo letras latinas).',
+  bannerHint: 'Predeterminado: MARTIN. Los textos largos se reducen automáticamente (máx. 16 caracteres).',
   labelSubtitle: 'Mensaje bajo el banner',
   subOpt_carnival: 'Cuenta atrás para el carnaval (11 nov)',
   subOpt_custom: 'Texto personalizado',

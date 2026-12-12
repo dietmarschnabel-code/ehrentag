@@ -68,7 +68,7 @@ I18N.ja = {
   warnHint: '強調された日付は黄色で表示されます。0日＝強調しない。',
   bannerTitle: 'バナーとメッセージ',
   labelBannerText: 'バナーの文字',
-  bannerHint: '初期値：MARTIN。長い文字は自動的に小さくなります（最大16文字、ラテン文字のみ対応）。',
+  bannerHint: '初期値：MARTIN。長い文字は自動的に小さくなります（最大16文字）。',
   labelSubtitle: 'バナーの下のメッセージ',
   subOpt_carnival: 'カーニバル・シーズン（11月11日）までのカウントダウン',
   subOpt_custom: '自由入力',

@@ -68,7 +68,7 @@ I18N.zh = {
   warnHint: '高亮的日期以黄色显示。0天 = 不高亮。',
   bannerTitle: '横幅与提示',
   labelBannerText: '横幅文字',
-  bannerHint: '默认：MARTIN。较长的文字会自动缩小（最多16个字符；仅支持拉丁字母）。',
+  bannerHint: '默认：MARTIN。较长的文字会自动缩小（最多16个字符）。',
   labelSubtitle: '横幅下方的提示',
   subOpt_carnival: '倒计时：狂欢节季节（11月11日）',
   subOpt_custom: '自定义文字',
