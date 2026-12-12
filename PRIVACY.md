@@ -1,6 +1,6 @@
 # Privacy policy – Ehrentag-Manager / Special Days Manager
 
-*Last updated: 15 November 2026*
+*Last updated: 12 December 2026*
 
 Ehrentag-Manager (in English: Special Days Manager) is a small app for keeping track of birthdays, name days and other
 dates worth remembering. It is free and open source ([source code](https://github.com/dietmarschnabel-code/ehrentag)).
@@ -45,4 +45,4 @@ If this policy changes, the new version is published here with a new date.
 
 ## Contact
 
-Dietmar Schnabel · dschnabel64<at>gmail.com · [github.com/dietmarschnabel-code](https://github.com/dietmarschnabel-code)
+Dietmar Schnabel · dschnabel64@gmail.com · [github.com/dietmarschnabel-code](https://github.com/dietmarschnabel-code)
